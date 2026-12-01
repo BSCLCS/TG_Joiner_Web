@@ -138,3 +138,13 @@ python -m pytest tests -q
 ## Disclaimer
 
 This software is provided "as is", without warranty. The authors are not responsible for misuse, for banned or limited Telegram accounts, or for any damage. Use it only lawfully and in line with Telegram's Terms of Service and applicable privacy law.
+
+
+---
+
+## Creators & Developers
+
+TG Joiner Web is jointly created and developed by:
+
+- [BSCLCS](https://github.com/BSCLCS) — Co-creator & Developer
+- [Z3cur1ty-M4N](https://github.com/Z3cur1ty-M4N) — Co-creator & Developer
