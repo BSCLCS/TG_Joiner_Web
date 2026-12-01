@@ -1,4 +1,0 @@
-flask>=3.0,<4
-waitress>=3.0
-telethon==1.36.0
-pyaes>=1.6
